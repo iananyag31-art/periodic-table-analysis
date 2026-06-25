@@ -1,4 +1,4 @@
-<img width="1470" height="956" alt="Screenshot 2025-12-18 at 14 31 21" src="https://github.com/user-attachments/assets/c73eaa11-7930-4d32-90d2-d574714627c1" /># periodic-table-analysis
+# periodic-table-analysis
 Data analysis of periodic table elements using Python, Pandas and Matplotlib
 # Periodic Table Data Analysis
 
@@ -41,4 +41,4 @@ data analysis and visualisation.
 ## Author
 Ananya Gupta
 Class 12 (2026), Jaipur, Rajasthan
-Aspiring B.Cyber student — IIT Kanpur
+
